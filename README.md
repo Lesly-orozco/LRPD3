@@ -276,6 +276,5 @@ Docente: Landeo Alafaro, Elmer Leonidas.
 
 El trabajo se desarrolló con fines académicos, utilizando la base de datos proporcionada por el docente y documentando los procedimientos estadísticos realizados mediante R y RStudio.
 
-Repositorio GitHub: https://github.com/Lesly-orozco/LRPD3
-
+Repositorio GitHub: https://github.com/Lesly-orozco/LRPD3.git
 Proyecto: LRPD3 – Sistematización y Métodos Estadísticos.
