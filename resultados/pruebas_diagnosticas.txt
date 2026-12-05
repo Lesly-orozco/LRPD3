@@ -1,0 +1,12 @@
+
+	Shapiro-Wilk normality test
+
+data:  residuals(modelo)
+W = 0.99234, p-value = 0.4978
+
+
+	studentized Breusch-Pagan test
+
+data:  modelo
+BP = 2.1627, df = 3, p-value = 0.5393
+
